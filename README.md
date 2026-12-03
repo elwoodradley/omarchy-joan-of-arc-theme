@@ -17,8 +17,8 @@ The theme comes with its own Omarchy menu button. It's a fleur-de-lis while Joan
 Omarchy themes can't add bar buttons themselves, so install it as a plugin from this same repo:
 
 ```
-omarchy plugin add https://github.com/elwoodradley/omarchy-joan-of-arc-theme --yes
-omarchy plugin enable io.github.elwoodradley.fleur-menu --before omarchy.menu
+omarchy plugin add https://github.com/elwoodradley/omarchy-joan-of-arc-theme --enable --yes
+omarchy bar move io.github.elwoodradley.fleur-menu --before omarchy.menu
 omarchy plugin disable omarchy.menu
 ```
 
