@@ -10,6 +10,25 @@ A dark woodcut theme for [Omarchy](https://omarchy.org): midnight cobalt, pyre v
 omarchy theme install https://github.com/elwoodradley/omarchy-joan-of-arc-theme
 ```
 
+## Fleur-de-lis menu button
+
+The theme comes with its own Omarchy menu button. It's a fleur-de-lis while Joan of Arc is active, and the normal Omarchy logo under any other theme.
+
+Omarchy themes can't add bar buttons themselves, so install it as a plugin from this same repo:
+
+```
+omarchy plugin add https://github.com/elwoodradley/omarchy-joan-of-arc-theme --yes
+omarchy plugin enable io.github.elwoodradley.fleur-menu --before omarchy.menu
+omarchy plugin disable omarchy.menu
+```
+
+The last line only hides the stock button; the menu itself keeps working. To go back:
+
+```
+omarchy plugin enable omarchy.menu --before io.github.elwoodradley.fleur-menu
+omarchy plugin remove io.github.elwoodradley.fleur-menu --yes
+```
+
 ## Wallpapers
 
 Eight 2880×1800 lossless scenes that tell her story in order. A red sun runs through it until it becomes the fire and goes out.
