@@ -1,0 +1,38 @@
+# Joan of Arc: midnight cobalt, pyre vermilion, steel, bone and lily gold.
+mode = "dark"
+
+accent = "#ff5533"
+selection = "#1c2861"
+muted = "#757a9c"
+
+background = "#080a16"
+dark_background = "#05060f"
+darker_background = "#030409"
+lighter_background = "#141a38"
+
+foreground = "#e8dcc6"
+dark_foreground = "#a89f90"
+light_foreground = "#f0e6d4"
+bright_foreground = "#fff6e4"
+
+selection_foreground = "#fff6e4"
+selection_background = "#2a3a94"
+
+hyprland_active_border = "rgba(ff5533ff) rgba(e9b44cff) 45deg"
+hyprland_inactive_border = "rgba(1c2861aa)"
+
+red = "#f0483e"
+yellow = "#e9b44c"
+orange = "#f58a42"
+green = "#9db57c"
+cyan = "#94b8c9"
+blue = "#7590ff"
+magenta = "#cf86a6"
+brown = "#94633f"
+
+bright_red = "#ff7262"
+bright_yellow = "#ffd27a"
+bright_green = "#bdd49a"
+bright_cyan = "#b9d8e6"
+bright_blue = "#9db1ff"
+bright_magenta = "#eba9c4"
