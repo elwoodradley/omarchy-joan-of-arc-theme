@@ -6,23 +6,24 @@ A dark woodcut theme for [Omarchy](https://omarchy.org): midnight cobalt, pyre v
 
 ## Install
 
+![The fleur-de-lis menu button in the Omarchy bar](menu-button.png)
+
+Get the theme **and** its fleur-de-lis menu button:
+
+```
+omarchy theme install https://github.com/elwoodradley/omarchy-joan-of-arc-theme &&
+omarchy plugin add https://github.com/elwoodradley/omarchy-joan-of-arc-theme --enable --yes &&
+omarchy bar move io.github.elwoodradley.fleur-menu --before omarchy.menu &&
+omarchy plugin disable omarchy.menu
+```
+
+Or just the theme, with the normal menu button:
+
 ```
 omarchy theme install https://github.com/elwoodradley/omarchy-joan-of-arc-theme
 ```
 
-## Fleur-de-lis menu button
-
-The theme comes with its own Omarchy menu button. It's a fleur-de-lis while Joan of Arc is active, and the normal Omarchy logo under any other theme.
-
-Omarchy themes can't add bar buttons themselves, so install it as a plugin from this same repo:
-
-```
-omarchy plugin add https://github.com/elwoodradley/omarchy-joan-of-arc-theme --enable --yes
-omarchy bar move io.github.elwoodradley.fleur-menu --before omarchy.menu
-omarchy plugin disable omarchy.menu
-```
-
-The last line only hides the stock button; the menu itself keeps working. To go back:
+The button is a small plugin in this repo ([BarWidget.qml](BarWidget.qml)). It's a fleur-de-lis while Joan of Arc is active and the Omarchy logo under any other theme. To go back to the stock button:
 
 ```
 omarchy plugin enable omarchy.menu --before io.github.elwoodradley.fleur-menu
